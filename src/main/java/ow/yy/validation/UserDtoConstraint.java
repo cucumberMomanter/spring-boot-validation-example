@@ -11,7 +11,7 @@ import java.lang.annotation.Target;
 @Constraint(validatedBy = {UserDtoCorrectlyValidator.class})
 @Target({ElementType.TYPE})
 @Retention(RetentionPolicy.RUNTIME)
-public @interface UserDtoCorrectly {
+public @interface UserDtoConstraint {
 
     String message() default "";
 
